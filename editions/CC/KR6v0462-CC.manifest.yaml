@@ -1,0 +1,78 @@
+canonical_identifier: bkk:krp/KR6v0462/CC/v1
+canonical_location: https://kanripo.org/bkk/KR6v0462/CC/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 般若融心論
+  identifiers:
+    krp: KR6v0462
+    cbeta: CC005n0005
+    cbeta_old_id: CC005n0005
+    authorityid: CA0008664
+    json_key: CC0005
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/CC/CC005/CC005n0005.xml
+    old_id: CC005n0005
+  edition:
+    short: CC
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0462_000-CC.yaml, hash: 'sha256:6d4f06d7017c6d495dea2f9e087075cb19dda1b0999d517e989f7185976b4686'}
+  - {seq: 1, filename: KR6v0462_001-CC.yaml, hash: 'sha256:cad11442baa5527ea16dd1aaffffa24aec53e0a798696c0181c96d18b535d3ff'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0462_000-CC.markers.yaml, hash: 'sha256:0595c17d676ea0523ff8ed23642d8e8e7e2856bc96a6bd81239f21ce17b93386'}
+  - {seq: 1, role: markers, filename: assets/KR6v0462_001-CC.markers.yaml, hash: 'sha256:5f84f4e4847b356337f5c3253ae1f12bde05db3d81e063fd1a11ed1d61b9724e'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6v0462_CC_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0462_CC_000-mulu-2
+    span:
+    - front
+    - 0
+    - 0
+  label: 重刻序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0462_CC_000-mulu-3
+    span:
+    - front
+    - 315
+    - 315
+  label: 緣起序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0462_CC_000-mulu-4
+    span:
+    - front
+    - 1137
+    - 1137
+  label: 般若融心論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0462_CC_001-juan-start
+    span:
+    - body
+    - 0
+    - 11092
+  label: 般若融心論
+  type: juan
+  level: 1
+hash: sha256:435d559e024cee35938eabbd9d2c1424ef8dd0fc5f11462dada8d32f45cd43a3

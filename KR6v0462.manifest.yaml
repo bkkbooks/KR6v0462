@@ -1,0 +1,80 @@
+canonical_identifier: bkk:krp/KR6v0462/v1
+canonical_location: https://kanripo.org/bkk/KR6v0462/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 般若融心論
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/CC/CC005/CC005n0005.xml
+    old_id: CC005n0005
+  edition:
+    short: bkk
+editions:
+- short: 選集
+  label: 選集
+  source_xml_id: wit.orig
+- short: CC
+assets:
+  parts:
+  - {seq: 0, filename: KR6v0462_000.yaml, hash: 'sha256:0d30f838f58204c35bef163d6fa246334e1294973e118da26e546d34d9f14bf9'}
+  - {seq: 1, filename: KR6v0462_001.yaml, hash: 'sha256:1feffe8e810841b03db8b66acab297a98e508587cc6f833ab3cf47604b65a301'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR6v0462_000.markers.yaml, hash: 'sha256:18a73e5bcf0ef2cfe53c0f4a952fe8f25fd54c3def364e4f276877a58ade5173'}
+  - {seq: 1, role: markers, filename: assets/KR6v0462_001.markers.yaml, hash: 'sha256:0c6aac9eb5ee219f32b0712276af23b955c6178bf6d9919b0b69a75edbbffab1'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR6v0462_CC_000-mulu-1
+    span:
+    - front
+    - 0
+    - 0
+  label: 序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0462_CC_000-mulu-2
+    span:
+    - front
+    - 0
+    - 0
+  label: 重刻序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0462_CC_000-mulu-3
+    span:
+    - front
+    - 315
+    - 315
+  label: 緣起序
+  type: mulu
+  level: 1
+- ref:
+    seq: 0
+    marker_id: KR6v0462_CC_000-mulu-4
+    span:
+    - front
+    - 1137
+    - 1137
+  label: 般若融心論
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0462_CC_001-juan-start
+    span:
+    - body
+    - 0
+    - 11092
+  label: 般若融心論
+  type: juan
+  level: 1
+hash: sha256:df0255f370557d3c8614bd9af677184120e855470a26e08e4d66aebf5cb3dc57
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
