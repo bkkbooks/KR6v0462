@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0462/v1
 canonical_location: https://kanripo.org/bkk/KR6v0462/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 般若融心論
   source:
@@ -18,11 +18,11 @@ editions:
 - short: CC
 assets:
   parts:
-  - {seq: 0, filename: KR6v0462_000.yaml, hash: 'sha256:6d4f06d7017c6d495dea2f9e087075cb19dda1b0999d517e989f7185976b4686'}
-  - {seq: 1, filename: KR6v0462_001.yaml, hash: 'sha256:cad11442baa5527ea16dd1aaffffa24aec53e0a798696c0181c96d18b535d3ff'}
+  - {seq: 0, filename: KR6v0462_000.yaml, hash: 'sha256:31e79b9720b400b1bf6f469b3c49c9295eed84f43ab2b72cecef409818ac404e'}
+  - {seq: 1, filename: KR6v0462_001.yaml, hash: 'sha256:da1b2592e678f420631d30733452fbac362822429d25cba397ed7e8f2f8c0adb'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0462_000.markers.yaml, hash: 'sha256:085616cac746d40d3921a16e223479e98ef5cecb19346cdc6a05e639831d4f51'}
-  - {seq: 1, role: markers, filename: assets/KR6v0462_001.markers.yaml, hash: 'sha256:dfa010eb5ff1ef2c9dcff7ade03a4b69662703387a27b1de634aca1d9314f70f'}
+  - {seq: 0, role: markers, filename: assets/KR6v0462_000.markers.yaml, hash: 'sha256:9610905a5d86db015aeff5d1a9fc67f24794059e3d0ab1ddb7a4f998c09fd0b3'}
+  - {seq: 1, role: markers, filename: assets/KR6v0462_001.markers.yaml, hash: 'sha256:809bfed85e23292e8bb2e3214a089d8527817208157c0007ee8b6fa990b8237c'}
 table_of_contents:
 - ref:
     seq: 0
@@ -74,4 +74,7 @@ table_of_contents:
   label: 般若融心論
   type: juan
   level: 1
-hash: sha256:285f6542a8fc72fd00f1f33cab6e569a5e0bb7bd02156abfbaea2577f03e32bb
+hash: sha256:9942191bff4ad27c7f053c88cc69556117503be0a0d69e22d15e17b1f8795907
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
