@@ -19,17 +19,17 @@ metadata:
     short: CC
 assets:
   parts:
-  - {seq: 0, filename: KR6v0462_000-CC.yaml, hash: 'sha256:6d4f06d7017c6d495dea2f9e087075cb19dda1b0999d517e989f7185976b4686'}
+  - {seq: 0, filename: KR6v0462_000-CC.yaml, hash: 'sha256:f518d5c7b954c80ce83dabb4971e4d683ac17553053fc42b6bf85b183ad34142'}
   - {seq: 1, filename: KR6v0462_001-CC.yaml, hash: 'sha256:cad11442baa5527ea16dd1aaffffa24aec53e0a798696c0181c96d18b535d3ff'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0462_000-CC.markers.yaml, hash: 'sha256:0595c17d676ea0523ff8ed23642d8e8e7e2856bc96a6bd81239f21ce17b93386'}
+  - {seq: 0, role: markers, filename: assets/KR6v0462_000-CC.markers.yaml, hash: 'sha256:11fadfac7805c181332a22b9010a9e1963095a006da0d1be051c7dcf1892c170'}
   - {seq: 1, role: markers, filename: assets/KR6v0462_001-CC.markers.yaml, hash: 'sha256:5f84f4e4847b356337f5c3253ae1f12bde05db3d81e063fd1a11ed1d61b9724e'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6v0462_CC_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -39,7 +39,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0462_CC_000-mulu-2
     span:
-    - front
+    - body
     - 0
     - 0
   label: 重刻序
@@ -49,7 +49,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0462_CC_000-mulu-3
     span:
-    - front
+    - body
     - 315
     - 315
   label: 緣起序
@@ -59,7 +59,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0462_CC_000-mulu-4
     span:
-    - front
+    - body
     - 1137
     - 1137
   label: 般若融心論
@@ -75,4 +75,4 @@ table_of_contents:
   label: 般若融心論
   type: juan
   level: 1
-hash: sha256:435d559e024cee35938eabbd9d2c1424ef8dd0fc5f11462dada8d32f45cd43a3
+hash: sha256:e6ce94260655dfdb9dbc535b33f2f86160183471d939c7dd20601a9bac79ee20

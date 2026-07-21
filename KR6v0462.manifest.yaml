@@ -18,17 +18,17 @@ editions:
 - short: CC
 assets:
   parts:
-  - {seq: 0, filename: KR6v0462_000.yaml, hash: 'sha256:31e79b9720b400b1bf6f469b3c49c9295eed84f43ab2b72cecef409818ac404e'}
+  - {seq: 0, filename: KR6v0462_000.yaml, hash: 'sha256:525d42221ae3366b689d89e05bc51db4643720bb688bac1a5772726d4cbb6771'}
   - {seq: 1, filename: KR6v0462_001.yaml, hash: 'sha256:da1b2592e678f420631d30733452fbac362822429d25cba397ed7e8f2f8c0adb'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6v0462_000.markers.yaml, hash: 'sha256:9610905a5d86db015aeff5d1a9fc67f24794059e3d0ab1ddb7a4f998c09fd0b3'}
+  - {seq: 0, role: markers, filename: assets/KR6v0462_000.markers.yaml, hash: 'sha256:a539b162aed957210dc6a624876313e6c83e0632647250ff445791015f92dc84'}
   - {seq: 1, role: markers, filename: assets/KR6v0462_001.markers.yaml, hash: 'sha256:809bfed85e23292e8bb2e3214a089d8527817208157c0007ee8b6fa990b8237c'}
 table_of_contents:
 - ref:
     seq: 0
     marker_id: KR6v0462_CC_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -38,7 +38,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0462_CC_000-mulu-2
     span:
-    - front
+    - body
     - 0
     - 0
   label: 重刻序
@@ -48,7 +48,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0462_CC_000-mulu-3
     span:
-    - front
+    - body
     - 315
     - 315
   label: 緣起序
@@ -58,7 +58,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6v0462_CC_000-mulu-4
     span:
-    - front
+    - body
     - 1137
     - 1137
   label: 般若融心論
@@ -74,7 +74,7 @@ table_of_contents:
   label: 般若融心論
   type: juan
   level: 1
-hash: sha256:9942191bff4ad27c7f053c88cc69556117503be0a0d69e22d15e17b1f8795907
+hash: sha256:847fb84043d185393b8244f69039a5e28583732037af703758a21f07b5e3251d
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
